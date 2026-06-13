@@ -40,7 +40,14 @@ function mostrarMensaje(){
         "Vamos mis amores, vamoss",
         "Me importas",
         "El mundo es mejor contigo",
-        "Te he visto enfrente sonriente, valiente, te quiero tanto 🎶"
+        "Te he visto enfrente sonriente, valiente, te quiero tanto 🎶",
+        "Te quiero como no tienes idea",
+        "I'll be there for you",
+        "No hay dia en que no seas increible",
+        "Eres de lo mejor que me ha pasado",
+        "You're the best",
+        "Siempre que estoy contigo todo es mejor",
+        "Everything has been better since you came to my life ❤️"
     ];
 
     if (mensajesRestantes.length === 0) {
