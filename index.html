@@ -5,28 +5,62 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Para una V</title>
         <link rel="stylesheet" href="style.css">
-        <script src="script.js"></script>
+        <script src="script.js" defer></script>
+        <link rel="icon" href="images/snoopy.jpeg">
     </head>
 
     <body>
-        <div class="container">
+        <main class="container">
             <h1 class="texto">Para una V</h1>
             <h2 class="texto_2">De la otra B</h2>
-            <button class="boton" onclick="mostrarMensaje()"> Picale aquí :)</button>
-            <img src ="snoopy.jpeg" class="imagen">
+            <button class="boton boton-frases" id="mostrar-mensaje" type="button">
+                <span aria-hidden="true">✨</span> Picale aquí<span aria-hidden="true">✨</span>
+            </button>
+
+            <section class="carrusel" aria-label="Cartitas para ti">
+                <button class="carrusel-control carrusel-anterior" type="button" aria-label="Cartita anterior">&#8249;</button>
+                <div class="carrusel-ventana">
+                    <div class="carrusel-pistas">
+                        <article class="carrusel-carta carrusel-carta--activa" aria-hidden="false">
+                            <span class="carrusel-icono" aria-hidden="true">☀️</span>
+                            <h3>Always remember</h3>
+                            <p>Esto también va a pasar. Respira, descansa y recuerda que no tienes que hacerlo todo hoy.</p>
+                        </article>
+                        <article class="carrusel-carta" aria-hidden="true">
+                            <span class="carrusel-icono" aria-hidden="true">🌱</span>
+                            <h3>Always remember</h3>
+                            <p>Los pequeños pasos también cuentan. Estoy muy orgullosa de todo lo que has logrado.</p>
+                        </article>
+                        <article class="carrusel-carta" aria-hidden="true">
+                            <span class="carrusel-icono" aria-hidden="true">⭐</span>
+                            <h3>Always remember</h3>
+                            <p>Eres suficiente exactamente como eres, y el mundo es mejor contigo en él.</p>
+                        </article>
+                        <article class="carrusel-carta" aria-hidden="true">
+                            <span class="carrusel-icono" aria-hidden="true">🫂</span>
+                            <h3>Always remember</h3>
+                            <p>Si necesitas una pausa, un abrazo o compañía, aquí voy a estar.</p>
+                        </article>
+                    </div>
+                </div>
+                <button class="carrusel-control carrusel-siguiente" type="button" aria-label="Siguiente cartita">&#8250;</button>
+                <div class="carrusel-puntos" aria-label="Elegir cartita"></div>
+            </section>
+
+            <img src="us.jpg" class="imagen" id="imagen-inferior" alt="no cargó jaskjs. Imaginate una foto nuestra">
             <footer class ="texto_2">
-                <p> Para cuando lo necesites I'll be there for you micorazon 🫂 </p>
-                <p> te amo </p>
+                <p>Para cuando lo necesites, I'll be there for you, mi corazón 🫂</p>
+                <p>Te amo</p>
             </footer>
-        </div>
+        </main>
         
-        <div id="modal" class="modal">
+        <dialog id="modal" class="modal" aria-labelledby="modal-titulo">
             <div class="modal-contenido">
-                <span class="cerrar" onclick="cerrarModal()">&times;</span>
+                <button class="cerrar" id="cerrar-modal" type="button" aria-label="Cerrar mensaje" autofocus>&times;</button>
                 <p id="mensaje"></p>
-                <p class ="texto_3">Atte: La otra B</p>
+                <p class="texto_3">Atte: La otra B</p>
             </div>
-        </div>
+        </dialog>
 
     </body>
 </html>
